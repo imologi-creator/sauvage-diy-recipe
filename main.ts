@@ -36,8 +36,9 @@ MIXING ORDER
 
 DILUTION — 15% EDP
 5. Add the remaining 20.50 g perfumer's alcohol 96% (total alcohol 25.50 g; 4.50 g concentrate + 25.50 g alcohol = 30.00 g, ~30 ml at 15%).
-6. Chill-filter: refrigerate 48 hours at ~4 C to precipitate waxes, then filter through a coffee filter into a clean amber spray bottle.
+6. Chill-filter: refrigerate 48 hours at ~4 C to precipitate waxes, then filter through a coffee filter (not a paper towel — it sheds fibres) into a clean amber spray bottle.
 7. Rest 48 hours at room temperature before the first spray test. Scent settles: bright bergamot first, spicy-floral heart, then a dry ambroxan-vanilla base.
+No 0.01 g scale? Use drops only and make a 10 ml test batch first — divide every weight by 3, then scale up only if you like it.
 
 SAFETY — READ FIRST
 - Patch test: 1 spray on the inner forearm, wait 24 hours. Stop if red, itchy or swollen. Do not apply to broken or irritated skin.
